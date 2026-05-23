@@ -1,0 +1,6 @@
+{
+  "name": "Web Store",
+  "short_name": "Store",
+  "start_url": ".",
+  "display": "standalone"
+}
